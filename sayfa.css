@@ -9,7 +9,7 @@ header{background:#8FD3F2}
 header .ic{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:16px;padding-bottom:16px}
 .ust{display:flex;align-items:center;gap:8px}.ust img{margin:-26px 0 -14px -8px}
 .logo{font-weight:800;font-size:28px}
-nav{display:flex;gap:4px;margin-left:-14px}
+nav{display:flex;flex-wrap:wrap;gap:4px;margin-left:-14px}
 nav a{padding:10px 14px;border-radius:24px;color:#2B2350;text-decoration:none;font-weight:800;font-size:16px}
 nav a:hover{background:rgba(255,255,255,.45)}nav a[aria-current]{background:#fff}
 main{padding-top:40px!important;padding-bottom:72px!important}
